@@ -1,4 +1,4 @@
-# Level 2 — Projects and Advanced Experiments
+# Level 2 — Intermediate Python Concepts
 
 51 program folders covering collections, tkinter, functions, searching and sorting. A folder can contain several exercises or a single project.
 
