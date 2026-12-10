@@ -25,3 +25,4 @@ This Tkinter draft demonstrates sending two fields to a form connected to a spre
 ## Known Limitations
 
 - The script defines the widgets but has no Tkinter event loop. FORM_RESPONSE_URL, FORM_NAME_FIELD and FORM_PLACE_FIELD refer to a form you control. The callback submits the entered values when invoked in a running GUI.
+- Use the full entry parameter names, such as entry.123456, for FORM_NAME_FIELD and FORM_PLACE_FIELD.
