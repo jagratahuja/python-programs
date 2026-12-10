@@ -1,102 +1,29 @@
 # Python Programs
 
-This repository contains a structured collection of Python programs created during my early programming journey.
+A coursework and practice archive documenting my first steps with Python. The current checkout contains 21 exercise solutions. The larger collection is being added in stages.
 
-The programs in this repository document my progression while learning Python through exercises, mini-projects, and coursework.
+## What's here
 
-⚠️ Programs will be uploaded gradually after review and organization to ensure the repository remains structured and readable.
+| Path | Contents |
+| --- | --- |
+| [level-1/](level-1/) | Runnable exercises on input, variables, arithmetic, strings, output formatting and conditional branching |
+| [level-2/](level-2/) | Placeholder for intermediate exercises |
+| [level-3/](level-3/) | Placeholder for larger projects and experiments |
 
-## Python Programs Archive
+Exercises are grouped by topic. Published entries pair a `Question.md` prompt with a `Code.py` solution.
 
-Total Programs: 200
+## Run an exercise
 
-Progress
+Use Python 3. From the repository root, quote paths that contain spaces.
 
-[21/?] Level 1
+```bash
+python "level-1/Python Syntax/G204 - Calculator/Code.py"
+```
 
-[0/?] Level 2
+Read the corresponding [exercise prompt](level-1/Python%20Syntax/G204%20-%20Calculator/Question.md) first, then follow the script's terminal prompts. The current archive has no central package or launcher.
 
-[0/?] Level 3
+## Status and attribution
 
-[0/?] Level 4
+Jagrat Ahuja wrote the posted solutions as part of coursework and independent practice. Exercise prompts are included for context. The current checkout focuses on fundamentals. Future uploads can add more advanced examples and sample inputs.
 
-Uploaded: 21 / 200 
-(10.5%)
-
----
-
-## Contents
-
-This repository will include:
-
-• 200+ Python programs  
-• Logic and algorithm exercises  
-• Data structure implementations  
-• Tkinter GUI experiments  
-• Turtle graphics projects  
-• Small API-based tools  
-• School practical assignments  
-
----
-
-## Structure
-
-Programs are organized based on learning progression.
-
-### Level 1 — Python Fundamentals
-- Python Syntax
-- Conditional Branching
-- Loops
-- Built-in Functions
-- Drawing with Turtle Graphics
-- Functions
-- Small Exercises and Mini-projects
-
-### Level 2 — Intermediate Concepts
-- Lists and Dictionaries
-- Data Structures
-- Tkinter GUI programs
-- Advanced Functions
-- Searching and Sorting algorithms
-
-### Level 3 — Projects and Experiments
-- Pygame Projects
-- Introductory AI / ML experiments
-- Small Experimental Programs
-
-### Level 4 — School Practical Programs
-- Class XI Python practical assignments
-- Question + Code + Output documentation
-
----
-
-## Purpose
-
-This repository serves as a record of my early programming development and learning progression in Python.
-
-Many of these programs were written while exploring core programming concepts through structured coursework, experimentation, and personal learning.
-
-The goal of this repository is to document my journey and growth as a programmer.
-
----
-
-## Authorship
-
-All programs in this repository were written by me as part of my early programming learning journey.
-
-These programs were developed independently while exploring Python concepts through exercises, coursework, and small projects.
-
-Most of this work was created before the widespread availability of AI coding tools and reflects my personal experimentation and learning process with Python programming.
-
----
-
-## Future Improvements
-
-• Code cleanup and refactoring  
-• Improved documentation  
-• Explanations for selected programs  
-• Better organization of folders and projects  
-
----
-
-Built with ❤️ by Jagrat Ahuja
+[MIT license](LICENSE).
