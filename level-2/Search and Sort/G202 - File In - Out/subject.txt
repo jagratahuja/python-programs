@@ -1,0 +1,1 @@
+maths 100;science 94;french 98;english 92;hindi 87;
