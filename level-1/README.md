@@ -1,4 +1,4 @@
-# Level 1 — Intermediate Python Concepts
+# Level 1 — Python Fundamentals
 
 84 program folders covering syntax, branching, loops, built-ins, turtle graphics and functions. A folder can contain several exercises or a single project.
 
