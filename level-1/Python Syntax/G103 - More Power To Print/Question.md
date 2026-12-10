@@ -15,3 +15,7 @@ This program demonstrates additional uses of the Python `print()` function, incl
 - Blank line printing using `print()`
 - String concatenation using `+`
 - Basic console output formatting
+
+## Notes
+
+The source contains the five task sections twice, so each example runs twice.
