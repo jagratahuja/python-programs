@@ -26,3 +26,4 @@ Train a small decision tree on labeled sentences after converting them into word
 ## Known Limitations
 
 - This example trains and evaluates a classifier on a small hard-coded dataset for practice. It only demonstrates the supplied examples.
+- Pass a list containing one sentence to sentiment_classification. Passing a bare string raises a validation error.
