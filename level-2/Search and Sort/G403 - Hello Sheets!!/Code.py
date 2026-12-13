@@ -54,9 +54,16 @@ def push():
 # Make sure you use the variable URL for it.
 # Concat the variables 'name' and 'place' to the the google sheet link
 
-  r = requests.get(url, params={name_field:name,place_field:place})
-  print("Done. Check the sheets")
-  print(r)
+  if not url.startswith("https://"):
+    print("Use an HTTPS form URL.")
+    return
+  try:
+    response = requests.post(url, data={name_field: name, place_field: place}, timeout=10, allow_redirects=False)
+    response.raise_for_status()
+  except requests.RequestException:
+    print("Form request failed.")
+    return
+  print("Form response status:", response.status_code)
 # Create a button widget where the:
 # Text is “Save it”, width = 20 , command=push
 # Grid location column = 1 and row=5

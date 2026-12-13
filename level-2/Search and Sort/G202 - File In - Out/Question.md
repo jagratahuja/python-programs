@@ -24,4 +24,4 @@ This exercise practices Text files through a series of related activities.
 ## Known Limitations
 
 - Run from the program directory. The script appends to schoolitems.txt and subject.txt, so use a working copy to keep the supplied samples intact.
-- The inventory loop returns after the first row it checks. Items later in the file can be reported as missing.
+- The corrected search checks the entire list for a case-sensitive substring. If nothing matches, it appends the input to itemdetails.txt. Use a disposable copy of that file too.

@@ -14,7 +14,7 @@ This Tkinter draft demonstrates sending two fields to a form connected to a spre
 
 - Tkinter
 - Callback functions
-- Query parameters
+- HTTP POST form fields
 - HTTP requests
 
 ## Dependencies
@@ -24,5 +24,5 @@ This Tkinter draft demonstrates sending two fields to a form connected to a spre
 
 ## Known Limitations
 
-- The script defines the widgets but has no Tkinter event loop. FORM_RESPONSE_URL, FORM_NAME_FIELD and FORM_PLACE_FIELD refer to a form you control. The callback submits the entered values when invoked in a running GUI.
+- The script defines the widgets but has no Tkinter event loop. FORM_RESPONSE_URL, FORM_NAME_FIELD and FORM_PLACE_FIELD refer to a form you control. Use a trusted HTTPS form you control and fictitious inputs. The callback now sends fields in the POST body without following redirects. Check the sheet separately to confirm receipt.
 - Use the full entry parameter names, such as entry.123456, for FORM_NAME_FIELD and FORM_PLACE_FIELD.

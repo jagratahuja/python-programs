@@ -24,4 +24,4 @@ This partially recovered exercise combines nested conditions, menu-driven geomet
 
 ## Known Limitations
 
-- The source has a truncated print call and a malformed line joining two exercises. It does not compile. The damaged lines were preserved because reconstructing the missing content would require guessing.
+- Two lines were reconstructed for this copy. The fragment `print(fun` now prints the result of `func(number)`. The fragment `choice()ask 4: *****")` now calls the perimeter menu and prints the Task 4 heading on separate lines. The original middle condition still excludes 15 and 25. Use numbers for both menus.

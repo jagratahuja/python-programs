@@ -74,8 +74,7 @@ print()
 # If the item is not available, add the details to the file
 # Hint: Read the contents of the file into a list and use a search algorithm to find the item in the list
 item = open("itemdetails.txt", "r")
-for i in item:
-    li = i.split(";")
+li = item.read().split(";")
 item.close()
 
 
@@ -83,10 +82,10 @@ def search(list, x):
     for i in list:
         if x in i:
             print("the item is available")
+            print(i)
             return 0
-        else:
-            print("the item is unavailable")
-            return -1
+    print("the item is unavailable")
+    return -1
 
 
 put = input("Enter the item you want from this stationary shop")

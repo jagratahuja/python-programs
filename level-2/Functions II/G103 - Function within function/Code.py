@@ -33,7 +33,8 @@ print()
 # - Else returns the number as is
 func=lambda num: num*3 if num<15 else (num*2 if num>15 and num<25 else num)
 number=int(input("Please enter a number"))
-print(fun
+print(func(number))
+
 print("***** Task 2: *****")
 print()
 # Uncomment the statements below and click Run.
@@ -84,7 +85,9 @@ def choice():
     radius=float(input("Please enter the radius"))
     circle=lambda r:2*(3.14*r)
     print(circle(radius))
-choice()ask 4: *****")
+choice()
+
+print("***** Task 4: *****")
 print()
 
 # Write  a menu based  program using user-defined, lambda functions and turtle to draw :

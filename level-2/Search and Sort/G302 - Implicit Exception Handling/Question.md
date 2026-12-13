@@ -22,4 +22,4 @@ This Tkinter exercise looks up the entered place in OpenWeather and displays a t
 
 ## Known Limitations
 
-- Set OPENWEATHER_API_KEY to your own OpenWeather key for the lookup. The original error checks use exception classes as conditions, so API errors can still raise exceptions.
+- Set OPENWEATHER_API_KEY to your own OpenWeather key for the lookup. The lookup now handles failed requests and incomplete responses. The window can pause during the request.

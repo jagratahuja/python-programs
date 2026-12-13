@@ -8,7 +8,6 @@
 from tkinter import *
 import requests
 import os
-import json
 
 window=Tk()
 
@@ -32,15 +31,15 @@ def weather():
     temperature.configure(text="Set OPENWEATHER_API_KEY to look up the weather.", bg="red")
     return
   api="https://api.openweathermap.org/data/2.5/weather"
-  response=requests.get(api, params={"q":location,"appid":key})
-  x = response.json() 
-  if(KeyError):
-    temperature.configure(text="Invalid country/place name", bg="red")
-  if(ValueError):
-    temperature.configure(text="Please do not irritate me.",bg="gray")
-  y=x["main"]
-  current_temperature = round(y["temp"]-273.15)
-  
+  try:
+    response = requests.get(api, params={"q": location, "appid": key}, timeout=10)
+    response.raise_for_status()
+    current_temperature = round(response.json()["main"]["temp"] - 273.15)
+  except (requests.RequestException, KeyError, ValueError, TypeError):
+    temperature.configure(text="Weather unavailable. Check the place and settings.", bg="red")
+    description.configure(text="")
+    return
+
   if(current_temperature>25):
    temperature.configure(text=current_temperature, bg="yellow")
    description.configure(text="It appears to be hot")
