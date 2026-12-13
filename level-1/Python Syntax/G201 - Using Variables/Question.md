@@ -10,7 +10,7 @@ The program also shows examples of invalid variable names and explains why they 
 - Task 2: Declare variables for a favorite color and favorite number, then display them.
 - Task 3: Store a number in a variable and print it.
 - Task 4: Show examples of invalid variable names using comments (starting with a number, using special characters, and using reserved keywords).
-- Task 5: Store and print today's date using three variables: day, month, and year.
+- Task 5: Store and print a fixed example date using three variables: day, month, and year.
 
 ## Concepts Practiced
 - Variable declaration

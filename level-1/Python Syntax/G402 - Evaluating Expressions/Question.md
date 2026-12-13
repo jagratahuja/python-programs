@@ -17,3 +17,7 @@ It highlights the importance of type conversion when performing arithmetic opera
 - Real-world problem solving
 - Working with mixed data types
 - Mathematical formulas in Python
+
+## Known Limitations
+
+The initial example divides values returned by `input()` before converting them and raises `TypeError`. The program stops there in a normal run. Later sections show numeric conversion and the other three exercises.
