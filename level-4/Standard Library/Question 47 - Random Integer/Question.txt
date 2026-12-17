@@ -1,0 +1,1 @@
+Read two integer bounds in ascending order. Use randint() to generate and print a random integer between them, including both endpoints.

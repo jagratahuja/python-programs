@@ -1,0 +1,1 @@
+Enter a shopping amount and a discount percentage as integers. Display the amount payable after the discount.

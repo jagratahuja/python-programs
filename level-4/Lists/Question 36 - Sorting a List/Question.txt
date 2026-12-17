@@ -1,0 +1,1 @@
+Read an element count followed by that many integers. Sort the list in ascending order using sort() and display it.

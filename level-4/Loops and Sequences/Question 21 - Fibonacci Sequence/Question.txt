@@ -1,0 +1,1 @@
+Read the number of terms and display that many terms of the Fibonacci sequence, starting with 0 and 1.

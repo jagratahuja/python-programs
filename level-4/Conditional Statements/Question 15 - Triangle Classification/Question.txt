@@ -1,0 +1,1 @@
+Read three integer side lengths. Check whether they form a triangle. If they do, classify it as equilateral, isosceles or scalene.

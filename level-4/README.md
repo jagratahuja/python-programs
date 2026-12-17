@@ -1,86 +1,87 @@
 # Level 4 — Python Practicals
 
-50 numbered practicals covering Python fundamentals, functions, exception handling, file operations and stacks.
-
-Each folder contains the original question and recorded output in `Question.md`, the program in `Code.py` and any supporting files.
+50 numbered exercises on arithmetic, decisions, loops, strings, collections and the Python standard library.
 
 ## Running the examples
 
-Use Python 3 and run `python Code.py` from the question folder. The exercises use the standard library.
+Use Python 3 and run `python Code.py` from an exercise folder. No external packages are required.
 
-Run file-writing exercises in a working copy. Some programs overwrite or append to their data files. The notes for Questions 34, 37 and 45 describe how the supplied data was prepared for replay.
+Each `Question.txt` contains a plain-text prompt reconstructed from the program. The links below open `Question.md` with the same prompt, tasks, concepts and any notes on input limits.
 
 ## Topics
 
-### Python Fundamentals
+### Arithmetic
 
-- [Question 01 - Basic Arithmetic](Python%20Fundamentals/Question%2001%20-%20Basic%20Arithmetic/Question.md)
-- [Question 02 - Character Counts](Python%20Fundamentals/Question%2002%20-%20Character%20Counts/Question.md)
-- [Question 03 - Even Numbers in a List](Python%20Fundamentals/Question%2003%20-%20Even%20Numbers%20in%20a%20List/Question.md)
-- [Question 04 - Largest and Smallest Elements](Python%20Fundamentals/Question%2004%20-%20Largest%20and%20Smallest%20Elements/Question.md)
-- [Question 05 - Tuple Occurrences](Python%20Fundamentals/Question%2005%20-%20Tuple%20Occurrences/Question.md)
-- [Question 06 - Student Marks](Python%20Fundamentals/Question%2006%20-%20Student%20Marks/Question.md)
+- [Question 01 - Sum of Two Integers](Arithmetic/Question%2001%20-%20Sum%20of%20Two%20Integers/Question.md)
+- [Question 02 - Area of a Rectangle](Arithmetic/Question%2002%20-%20Area%20of%20a%20Rectangle/Question.md)
+- [Question 03 - Simple Interest](Arithmetic/Question%2003%20-%20Simple%20Interest/Question.md)
+- [Question 04 - Square and Cube](Arithmetic/Question%2004%20-%20Square%20and%20Cube/Question.md)
+- [Question 05 - Discounted Bill](Arithmetic/Question%2005%20-%20Discounted%20Bill/Question.md)
 
-### Functions
+### Conditional Statements
 
-- [Question 07 - Product and Difference](Functions/Question%2007%20-%20Product%20and%20Difference/Question.md)
-- [Question 08 - Factorial](Functions/Question%2008%20-%20Factorial/Question.md)
-- [Question 09 - Sum of Natural Numbers](Functions/Question%2009%20-%20Sum%20of%20Natural%20Numbers/Question.md)
-- [Question 10 - Greatest of Three Numbers](Functions/Question%2010%20-%20Greatest%20of%20Three%20Numbers/Question.md)
-- [Question 11 - Sum of List Elements](Functions/Question%2011%20-%20Sum%20of%20List%20Elements/Question.md)
-- [Question 12 - Prime Number Check](Functions/Question%2012%20-%20Prime%20Number%20Check/Question.md)
-- [Question 13 - Combinations Using Factorials](Functions/Question%2013%20-%20Combinations%20Using%20Factorials/Question.md)
-- [Question 14 - Palindrome Check](Functions/Question%2014%20-%20Palindrome%20Check/Question.md)
-- [Question 15 - Sum of Digits](Functions/Question%2015%20-%20Sum%20of%20Digits/Question.md)
-- [Question 16 - Factors of a Number](Functions/Question%2016%20-%20Factors%20of%20a%20Number/Question.md)
-- [Question 17 - Armstrong Number Check](Functions/Question%2017%20-%20Armstrong%20Number%20Check/Question.md)
-- [Question 18 - Area Calculator](Functions/Question%2018%20-%20Area%20Calculator/Question.md)
-- [Question 19 - Second Largest Element](Functions/Question%2019%20-%20Second%20Largest%20Element/Question.md)
-- [Question 20 - Character Frequencies](Functions/Question%2020%20-%20Character%20Frequencies/Question.md)
+- [Question 06 - Numbers Greater Than 100](Conditional%20Statements/Question%2006%20-%20Numbers%20Greater%20Than%20100/Question.md)
+- [Question 07 - Passing Percentage](Conditional%20Statements/Question%2007%20-%20Passing%20Percentage/Question.md)
+- [Question 08 - Even or Odd](Conditional%20Statements/Question%2008%20-%20Even%20or%20Odd/Question.md)
+- [Question 09 - Larger of Two Numbers](Conditional%20Statements/Question%2009%20-%20Larger%20of%20Two%20Numbers/Question.md)
+- [Question 10 - Sign of a Number](Conditional%20Statements/Question%2010%20-%20Sign%20of%20a%20Number/Question.md)
+- [Question 11 - Grades from Marks](Conditional%20Statements/Question%2011%20-%20Grades%20from%20Marks/Question.md)
+- [Question 12 - Day of the Week](Conditional%20Statements/Question%2012%20-%20Day%20of%20the%20Week/Question.md)
+- [Question 13 - Days in a Month](Conditional%20Statements/Question%2013%20-%20Days%20in%20a%20Month/Question.md)
+- [Question 14 - Leap Year](Conditional%20Statements/Question%2014%20-%20Leap%20Year/Question.md)
+- [Question 15 - Triangle Classification](Conditional%20Statements/Question%2015%20-%20Triangle%20Classification/Question.md)
 
-### Exception Handling
+### Loops and Sequences
 
-- [Question 21 - Division by Zero](Exception%20Handling/Question%2021%20-%20Division%20by%20Zero/Question.md)
-- [Question 22 - Integer Input and Squares](Exception%20Handling/Question%2022%20-%20Integer%20Input%20and%20Squares/Question.md)
-- [Question 23 - Division Exceptions](Exception%20Handling/Question%2023%20-%20Division%20Exceptions/Question.md)
-- [Question 24 - File Cleanup with Finally](Exception%20Handling/Question%2024%20-%20File%20Cleanup%20with%20Finally/Question.md)
-- [Question 25 - List Index Errors](Exception%20Handling/Question%2025%20-%20List%20Index%20Errors/Question.md)
-- [Question 26 - Missing File Handling](Exception%20Handling/Question%2026%20-%20Missing%20File%20Handling/Question.md)
-- [Question 27 - Name and Type Errors](Exception%20Handling/Question%2027%20-%20Name%20and%20Type%20Errors/Question.md)
-- [Question 28 - Calculator with Exception Handling](Exception%20Handling/Question%2028%20-%20Calculator%20with%20Exception%20Handling/Question.md)
+- [Question 16 - Counting from One](Loops%20and%20Sequences/Question%2016%20-%20Counting%20from%20One/Question.md)
+- [Question 17 - Multiplication Table](Loops%20and%20Sequences/Question%2017%20-%20Multiplication%20Table/Question.md)
+- [Question 18 - Sum of Digits](Loops%20and%20Sequences/Question%2018%20-%20Sum%20of%20Digits/Question.md)
+- [Question 19 - Sum of Even Numbers](Loops%20and%20Sequences/Question%2019%20-%20Sum%20of%20Even%20Numbers/Question.md)
+- [Question 20 - Factorial](Loops%20and%20Sequences/Question%2020%20-%20Factorial/Question.md)
+- [Question 21 - Fibonacci Sequence](Loops%20and%20Sequences/Question%2021%20-%20Fibonacci%20Sequence/Question.md)
+- [Question 22 - Prime Number Test](Loops%20and%20Sequences/Question%2022%20-%20Prime%20Number%20Test/Question.md)
+- [Question 23 - Numeric Palindrome](Loops%20and%20Sequences/Question%2023%20-%20Numeric%20Palindrome/Question.md)
+- [Question 24 - Arithmetic Progression](Loops%20and%20Sequences/Question%2024%20-%20Arithmetic%20Progression/Question.md)
+- [Question 25 - Geometric Progression](Loops%20and%20Sequences/Question%2025%20-%20Geometric%20Progression/Question.md)
 
-### Text Files
+### Strings
 
-- [Question 29 - Writing a Short Story](Text%20Files/Question%2029%20-%20Writing%20a%20Short%20Story/Question.md)
-- [Question 30 - Lines Starting with T](Text%20Files/Question%2030%20-%20Lines%20Starting%20with%20T/Question.md)
-- [Question 31 - Counting Letters and Digits](Text%20Files/Question%2031%20-%20Counting%20Letters%20and%20Digits/Question.md)
-- [Question 32 - Lines Words and Characters](Text%20Files/Question%2032%20-%20Lines%20Words%20and%20Characters/Question.md)
-- [Question 33 - Student Percentages Above 90](Text%20Files/Question%2033%20-%20Student%20Percentages%20Above%2090/Question.md)
-- [Question 34 - Appending Student Records](Text%20Files/Question%2034%20-%20Appending%20Student%20Records/Question.md)
-- [Question 35 - Numbered File Lines](Text%20Files/Question%2035%20-%20Numbered%20File%20Lines/Question.md)
-- [Question 36 - Words by Initial Letter](Text%20Files/Question%2036%20-%20Words%20by%20Initial%20Letter/Question.md)
-- [Question 37 - Replacing Words in a File](Text%20Files/Question%2037%20-%20Replacing%20Words%20in%20a%20File/Question.md)
+- [Question 26 - String Length](Strings/Question%2026%20-%20String%20Length/Question.md)
+- [Question 27 - String Reversal](Strings/Question%2027%20-%20String%20Reversal/Question.md)
+- [Question 28 - String Palindrome](Strings/Question%2028%20-%20String%20Palindrome/Question.md)
+- [Question 29 - Removing Vowels](Strings/Question%2029%20-%20Removing%20Vowels/Question.md)
+- [Question 30 - Character Counts](Strings/Question%2030%20-%20Character%20Counts/Question.md)
+- [Question 31 - Title Case](Strings/Question%2031%20-%20Title%20Case/Question.md)
+- [Question 32 - Substring After a Character](Strings/Question%2032%20-%20Substring%20After%20a%20Character/Question.md)
 
-### Binary Files
+### Lists
 
-- [Question 38 - Writing Employee Records](Binary%20Files/Question%2038%20-%20Writing%20Employee%20Records/Question.md)
-- [Question 39 - Reading Employee Records](Binary%20Files/Question%2039%20-%20Reading%20Employee%20Records/Question.md)
-- [Question 40 - Filtering Student Records](Binary%20Files/Question%2040%20-%20Filtering%20Student%20Records/Question.md)
-- [Question 41 - Candidate Record Management](Binary%20Files/Question%2041%20-%20Candidate%20Record%20Management/Question.md)
+- [Question 33 - Largest and Smallest List Elements](Lists/Question%2033%20-%20Largest%20and%20Smallest%20List%20Elements/Question.md)
+- [Question 34 - Counting Even List Elements](Lists/Question%2034%20-%20Counting%20Even%20List%20Elements/Question.md)
+- [Question 35 - Adding Unequal Lists](Lists/Question%2035%20-%20Adding%20Unequal%20Lists/Question.md)
+- [Question 36 - Sorting a List](Lists/Question%2036%20-%20Sorting%20a%20List/Question.md)
+- [Question 37 - Comparing Sort Methods](Lists/Question%2037%20-%20Comparing%20Sort%20Methods/Question.md)
+- [Question 38 - Longest String in a List](Lists/Question%2038%20-%20Longest%20String%20in%20a%20List/Question.md)
 
-### CSV Files
+### Tuples
 
-- [Question 42 - Writing Student CSV Records](CSV%20Files/Question%2042%20-%20Writing%20Student%20CSV%20Records/Question.md)
-- [Question 43 - Reading and Counting CSV Records](CSV%20Files/Question%2043%20-%20Reading%20and%20Counting%20CSV%20Records/Question.md)
-- [Question 44 - CSV Percentages Above 75](CSV%20Files/Question%2044%20-%20CSV%20Percentages%20Above%2075/Question.md)
-- [Question 45 - Average Student Percentage](CSV%20Files/Question%2045%20-%20Average%20Student%20Percentage/Question.md)
-- [Question 46 - Student Search by Admission Number](CSV%20Files/Question%2046%20-%20Student%20Search%20by%20Admission%20Number/Question.md)
-- [Question 47 - Employee Records with writerow](CSV%20Files/Question%2047%20-%20Employee%20Records%20with%20writerow/Question.md)
-- [Question 48 - Student Records with writerows](CSV%20Files/Question%2048%20-%20Student%20Records%20with%20writerows/Question.md)
+- [Question 39 - Traversing a Tuple](Tuples/Question%2039%20-%20Traversing%20a%20Tuple/Question.md)
+- [Question 40 - Maximum and Minimum in a Tuple](Tuples/Question%2040%20-%20Maximum%20and%20Minimum%20in%20a%20Tuple/Question.md)
+- [Question 41 - Counting Tuple Occurrences](Tuples/Question%2041%20-%20Counting%20Tuple%20Occurrences/Question.md)
+- [Question 42 - First Index in a Tuple](Tuples/Question%2042%20-%20First%20Index%20in%20a%20Tuple/Question.md)
 
-### Stacks
+### Dictionaries
 
-- [Question 49 - Stack Push](Stacks/Question%2049%20-%20Stack%20Push/Question.md)
-- [Question 50 - Stack Operations](Stacks/Question%2050%20-%20Stack%20Operations/Question.md)
+- [Question 43 - Student Dictionary](Dictionaries/Question%2043%20-%20Student%20Dictionary/Question.md)
+- [Question 44 - Character Frequency](Dictionaries/Question%2044%20-%20Character%20Frequency/Question.md)
+- [Question 45 - Dictionary Key Search](Dictionaries/Question%2045%20-%20Dictionary%20Key%20Search/Question.md)
+- [Question 46 - Dictionary Methods](Dictionaries/Question%2046%20-%20Dictionary%20Methods/Question.md)
+
+### Standard Library
+
+- [Question 47 - Random Integer](Standard%20Library/Question%2047%20-%20Random%20Integer/Question.md)
+- [Question 48 - Random Numbers with a Step](Standard%20Library/Question%2048%20-%20Random%20Numbers%20with%20a%20Step/Question.md)
+- [Question 49 - Random Number Functions](Standard%20Library/Question%2049%20-%20Random%20Number%20Functions/Question.md)
+- [Question 50 - Math Menu](Standard%20Library/Question%2050%20-%20Math%20Menu/Question.md)
 
 [Back to the archive](../README.md)

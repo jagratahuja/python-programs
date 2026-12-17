@@ -1,0 +1,1 @@
+Read the number of students. For each student, enter an integer roll number and a name. Display a dictionary that maps roll numbers to names.

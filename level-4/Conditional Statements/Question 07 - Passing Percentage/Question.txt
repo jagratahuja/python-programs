@@ -1,0 +1,1 @@
+Read a percentage as an integer. Print "Pass" only when the percentage is at least 33.

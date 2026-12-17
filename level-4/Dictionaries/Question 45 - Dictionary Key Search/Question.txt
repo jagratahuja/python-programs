@@ -1,0 +1,1 @@
+Create a dictionary that maps 1 to Apple, 2 to Banana and 3 to Mango. Read an integer key and display its fruit or report that the key is missing.

@@ -1,0 +1,1 @@
+Use a dictionary with marks of 85 in Maths, 78 in Physics and 92 in Chemistry. Display the keys, values and key-value pairs, then retrieve the Physics mark with get().

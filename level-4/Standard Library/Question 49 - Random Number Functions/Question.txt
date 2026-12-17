@@ -1,0 +1,1 @@
+Use the random module to display a random decimal from 0 up to but excluding 1, an integer from 1 through 10 and an even integer from 2 through 18.

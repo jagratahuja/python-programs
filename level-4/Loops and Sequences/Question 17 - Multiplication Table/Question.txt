@@ -1,0 +1,1 @@
+Read an integer and print its multiplication table for multipliers 1 through 10. Show both factors and the product on each line.

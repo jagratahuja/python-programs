@@ -1,0 +1,1 @@
+Enter the length and breadth of a rectangle as integers. Calculate and display its area.

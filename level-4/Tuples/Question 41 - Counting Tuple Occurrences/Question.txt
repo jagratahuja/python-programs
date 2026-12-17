@@ -1,0 +1,1 @@
+Given the tuple (2, 4, 6, 2, 8, 2, 10), read an integer and display how many times it occurs.

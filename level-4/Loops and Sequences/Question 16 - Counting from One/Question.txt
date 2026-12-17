@@ -1,0 +1,1 @@
+Read a positive integer n and print each number from 1 through n on a separate line.

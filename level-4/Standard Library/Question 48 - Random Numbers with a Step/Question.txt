@@ -1,0 +1,1 @@
+Read a start, stop and nonzero step that define a nonempty range. Use randrange() to draw five values from that range. The stop value is excluded and values may repeat.

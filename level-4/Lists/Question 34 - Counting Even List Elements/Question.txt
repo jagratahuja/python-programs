@@ -1,0 +1,1 @@
+Read a list of integers from the user. Count and display how many elements are even, including repeated values.

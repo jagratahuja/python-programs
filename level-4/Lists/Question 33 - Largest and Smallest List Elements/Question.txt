@@ -1,0 +1,1 @@
+Read a positive element count followed by that many integers. Store them in a list and display its largest and smallest elements.

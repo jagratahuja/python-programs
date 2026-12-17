@@ -1,0 +1,1 @@
+Read a string and display the result of converting it to title case with Python's title() method.

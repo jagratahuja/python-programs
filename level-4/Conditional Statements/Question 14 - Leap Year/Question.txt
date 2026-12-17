@@ -1,0 +1,1 @@
+Read a year and decide whether it is a leap year. Apply the divisibility rules for 4, 100 and 400.

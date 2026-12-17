@@ -1,0 +1,1 @@
+Read two integers and display their sum in a sentence that includes both numbers.

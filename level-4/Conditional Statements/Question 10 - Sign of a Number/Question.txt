@@ -1,0 +1,1 @@
+Read an integer and use two branches to distinguish negative values from values greater than or equal to zero.

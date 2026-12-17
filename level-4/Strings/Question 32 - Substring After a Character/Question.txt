@@ -1,0 +1,1 @@
+Read a string and a single search character. Find the first occurrence of the lowercase form of that character in the original string. Print everything after the match or report that it was absent.

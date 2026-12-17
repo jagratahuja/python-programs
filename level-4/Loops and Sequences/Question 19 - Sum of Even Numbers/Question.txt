@@ -1,0 +1,1 @@
+Read a positive integer n and display the sum of all positive even integers up to and including n.
