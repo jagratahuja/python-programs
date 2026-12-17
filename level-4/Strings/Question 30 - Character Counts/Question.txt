@@ -1,0 +1,1 @@
+Read a string and display separate counts for uppercase letters, lowercase letters and digits. Ignore all other characters.
