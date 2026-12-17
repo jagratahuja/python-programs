@@ -1,0 +1,1 @@
+Read a nonnegative integer and find the sum of its decimal digits using a while loop.
