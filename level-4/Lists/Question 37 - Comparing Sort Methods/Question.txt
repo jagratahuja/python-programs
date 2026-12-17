@@ -1,0 +1,1 @@
+Start with [5, 2, 9, 1, 7]. Show the result of sorted() alongside the original list. Then call sort() on the original list and display it again.
