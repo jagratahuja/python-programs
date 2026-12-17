@@ -1,0 +1,6 @@
+Hello World! This is a Sample Text File.
+Python Programming is fun and useful in 2025.
+There are 26 letters in the English alphabet.
+UPPERCASE and lowercase letters are both important.
+Numbers like 100, 200 and 300 are used in calculations.
+Data File Handling is a KEY topic in Class 12 Computer Science.
