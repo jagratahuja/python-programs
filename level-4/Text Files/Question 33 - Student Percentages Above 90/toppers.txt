@@ -1,0 +1,5 @@
+Jagrat,100
+Tathagat,80
+Vedant,85
+Vedanshi,65
+Dakshita,50
