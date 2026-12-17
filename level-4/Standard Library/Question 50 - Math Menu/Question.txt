@@ -1,0 +1,1 @@
+Create a menu using the math module and process ten choices. Offer square root, power, factorial, sine, cosine, tangent, floor, ceiling, base-10 logarithm and the value of pi. Read angles in radians and report invalid menu choices.
