@@ -1,0 +1,1 @@
+Read two integers and display the larger value. If the numbers are equal, display their common value.
