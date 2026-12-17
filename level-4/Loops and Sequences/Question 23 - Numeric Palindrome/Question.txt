@@ -1,0 +1,1 @@
+Read a nonnegative integer. Reverse its digits using arithmetic and report whether the reversed number equals the original.
