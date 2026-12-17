@@ -1,0 +1,1 @@
+Read a string and display it without the vowels a, e, i, o and u in either case. Keep all other characters in their original order and case.
