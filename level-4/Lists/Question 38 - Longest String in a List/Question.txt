@@ -1,0 +1,1 @@
+Read at least one string into a list. Display the longest string. If several strings share the greatest length, display the first one entered.
