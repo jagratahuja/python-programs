@@ -1,0 +1,1 @@
+Read a positive integer and determine whether it is prime by counting its positive divisors.
