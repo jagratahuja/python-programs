@@ -1,0 +1,1 @@
+Read a day number from 1 to 7 and display the weekday, starting with Monday as 1. Report an invalid day number for any other integer.
