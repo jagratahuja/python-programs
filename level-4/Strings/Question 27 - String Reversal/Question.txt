@@ -1,0 +1,1 @@
+Read a string and reverse it by processing one character at a time. Display the reversed string.
