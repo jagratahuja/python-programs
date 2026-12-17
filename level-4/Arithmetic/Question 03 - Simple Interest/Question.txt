@@ -1,0 +1,1 @@
+Read the principal, annual interest rate as a percentage and time in years. Calculate and display the simple interest.
