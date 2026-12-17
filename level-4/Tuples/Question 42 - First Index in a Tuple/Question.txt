@@ -1,0 +1,1 @@
+Given the tuple (10, 20, 30, 40, 50, 30), search for an integer. Print its first zero-based index or report that it is absent.
