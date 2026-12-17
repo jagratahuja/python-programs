@@ -1,6 +1,6 @@
 # Python Programs
 
-A coursework and practice archive documenting my progression with Python. This checkout contains 148 exercise and project folders. Individual files can contain several tasks.
+A coursework and practice archive documenting my progression with Python. This checkout contains 198 exercise and project folders. Individual files can contain several tasks.
 
 ## What's here
 
@@ -9,8 +9,9 @@ A coursework and practice archive documenting my progression with Python. This c
 | [level-1/](level-1/) | 84 | Syntax, branching, loops, built-ins, Turtle graphics and functions |
 | [level-2/](level-2/) | 51 | Collections, Tkinter, functions, searching and sorting |
 | [level-3/](level-3/) | 13 | Pygame and Pygame Zero projects, word clouds and introductory classification |
+| [level-4/](level-4/) | 50 | School practicals on functions, exceptions, text and binary files, CSV records and stacks |
 
-Exercises are grouped by topic. Each folder pairs a `Question.md` prompt with its `Code.py` source.
+Exercises are grouped by topic. Each folder pairs a `Question.md` prompt with its `Code.py` source. Level 4 also includes the recorded output for each question.
 
 ## Run an exercise
 
