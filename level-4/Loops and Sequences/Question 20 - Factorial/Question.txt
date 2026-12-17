@@ -1,0 +1,1 @@
+Read a nonnegative integer and calculate its factorial using a loop. Include the case where the input is zero.
