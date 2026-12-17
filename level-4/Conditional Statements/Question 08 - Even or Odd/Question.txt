@@ -1,0 +1,1 @@
+Read an integer and determine whether it is even or odd.
